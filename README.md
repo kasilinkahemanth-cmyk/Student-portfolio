@@ -1,4 +1,3 @@
-# Student-portfolio
 
 # Student Portfolio
 
